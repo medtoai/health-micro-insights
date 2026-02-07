@@ -1,5 +1,11 @@
 \# Health Micro-Insights
 
+![Python](https://img.shields.io/badge/Python-3.11+-blue)
+![Platform](https://img.shields.io/badge/Platform-Windows-lightgrey)
+![License](https://img.shields.io/badge/License-Educational-green)
+![Status](https://img.shields.io/badge/Status-Usable-success)
+
+WHO-based educational health micro tools with a one-click GUI.
 
 
 A small WHO-based educational health toolkit that provides quick, practical insights from minimal user input.
