@@ -18,6 +18,17 @@ A small WHO-based educational health toolkit that provides quick, practical insi
 
 \## Features
 
+## Screenshots
+
+### Main Interface
+![Main](screenshots/main.png)
+
+### BMI (WHO Adult)
+![BMI](screenshots/bmi.png)
+
+### Sleep Insight
+![Sleep](screenshots/sleep.png)
+
 \- BMI calculator (WHO adult classification)
 
 \- Sleep duration insight
@@ -50,5 +61,16 @@ A small WHO-based educational health toolkit that provides quick, practical insi
 
 python gui\_micro\_insights.py
 
+## One-Click Launch
+On Windows, simply double-click **run_gui.bat** to start the application.
+No additional setup required after installing Python.
 
+## Why this project?
+This project focuses on building small, complete, and practical health tools.
+Instead of complex platforms, it aims to deliver clear insights with minimal input
+and a simple user experience.
+
+## Download (Windows EXE)
+You can download the standalone Windows executable from the **Releases** page:
+https://github.com/medtoai/health-micro-insights/releases
 
